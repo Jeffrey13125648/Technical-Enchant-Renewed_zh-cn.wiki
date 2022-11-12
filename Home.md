@@ -1,1 +1,1 @@
-Welcome to the Technical-Enchant-Renewed_zh-cn wiki!
+欢迎使用Technical Enchant+的中文wiki！！(非官方)
