@@ -1,1 +1,36 @@
-欢迎使用Technical Enchant+的中文wiki！！(非官方)
+# **欢迎使用Technical Enchant+中文wiki!!(非官方)**
+
+这个数据包也被称为TE+，它被“更新”了，因为原始版本是由Hardel制造的。然而，这个数据包完全不同，有大量的原始内容来改善使用这个数据包时的体验。
+
+TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您想要的Minecraft版本的正确版本的数据包非常重要。
+
+![frek_hello2](https://user-images.githubusercontent.com/61703259/185483873-2647cd28-d7af-460b-b67d-f4101c3a02ae.png)
+
+
+## 下载
+* [Planet Minecraft](https://www.planetminecraft.com/data-pack/technical-enchant-for-1-17/)
+
+## **索引**
+
+* Items
+  - [Guide Book](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Guide-Book)
+  - [Charged Bookshelf](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Charged-Bookshelf)
+  - [Technical Anvil](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil)
+  - [Birthday Potion](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Birthday-Potion)
+
+* Main Mechanincs
+  - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
+  - [Disenchant system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Disenchant-system)
+  - [Technical Anvil Modes](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil-Modes)
+  - [Extentions](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extentions)
+  - [Admin Commands](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Admin-Commands)
+
+* New Enchantments
+  - [Custom Enchantments](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Enchantments)
+  - [Custom Curses](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Curses)
+  - [Exceeded vanilla books](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
+
+* External Features
+  - [Resource Pack](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/TE--Resource-pack)
+  - [Addons](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
+  - [Complements](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
