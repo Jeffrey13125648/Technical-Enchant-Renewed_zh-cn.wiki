@@ -4,6 +4,8 @@
 
 TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您想要的Minecraft版本的正确版本的数据包非常重要。
 
+* [英文原版](https://github.com/Frektip/Technical-Enchant-Renewed/wiki)
+
 ![frek_hello2](https://user-images.githubusercontent.com/61703259/185483873-2647cd28-d7af-460b-b67d-f4101c3a02ae.png)
 
 
