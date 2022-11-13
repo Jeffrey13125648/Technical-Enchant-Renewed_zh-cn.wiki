@@ -7,17 +7,17 @@
 附魔名称 | 最高等级 | 可用物品 | 描述 |
 ---         |    :-----:  | :---: |     :---     |
 精准射击 | 1 | 弓<br>弩 | 箭头不受重力影响 |
-防爆体质 | 1 | 弓<br>剑<br>三叉戟 | 苦力怕和tnt在你身边都不会爆炸 |
-蛛丝陷阱 | 1 | 弓 | 箭矢着陆时，会产生大量蜘蛛网 |
-攻速提升 | 3 | 剑<br>三叉戟 | 每级都会提升你的攻击速度 |
-连续得分奖励 | 1 | 剑 | 在短时间内你击杀的实体越多，你的伤害和速度越强 |
+潮湿 | 1 | 弓<br>剑<br>三叉戟 | 苦力怕和tnt在你身边都不会爆炸 |
+蛛丝陷阱 | 1 | 弓 | 箭矢着陆时，会产生大量蜘蛛网，如果射中生物，那么在他身边生成蜘蛛网 |
+轻巧 | 3 | 剑<br>三叉戟 | 每级都会提升你的攻击速度 |
+屠杀 | 1 | 剑 | 会增强你对鲜血的饥渴，在短时间内你击杀的实体越多，你的伤害和速度越强，这个效果很快就会消失 ，击杀生物来提升这个时间|
 爆炸箭矢 | 1 | 弓 | 在你射出的箭矢降落的位置产生爆炸 |
 火之波浪 | 1 | 弩 | 当箭矢击中生物或着陆，会在命中点生成一圈火焰 |
-狂战士 | 1 | 剑 | 使你血量越低就越强大 |
+反杀 | 1 | 剑 | 使你血量越低就越强大 |
 生命汲取 | 1 | 剑 | 可以从敌人身上吸血 |
-海神祝福 | 2 | 三叉戟 | 赐予你海神的祝福，命中敌人时有概率召唤水龙卷 |
-剧毒附加 | 3 | 剑<br>三叉戟 | 会使目标获得剧毒效果 |
-地刺 | 1 | 弩 | 当你的箭矢击中生物或着陆，他会召唤一个地刺，被命中的敌人会获得 "失明" 效果 |
+海神祝福 | 2 | 三叉戟 | 赐予你海神的祝福，当你处于水中或下雨或打雷时命中敌人时有概率召唤水龙卷 |
+毒刃 | 3 | 剑<br>三叉戟 | 会使目标获得剧毒效果 |
+地刺 | 1 | 弩 | 当你的箭矢击中生物或着陆，他会召唤一个地刺，被命中的敌人会获得失明效果 |
 狙击 | 1 | 弩 | 你射出的箭矢飞行越远伤害越高 |
 审判 | 1 | 三叉戟 | 被击中的实体会被送到天上 (在水中无效) |
 经验增益 | 1 | 斧头<br>剑<br>三叉戟 | 当你击杀了生物你将会获得额外经验 |
@@ -27,46 +27,46 @@
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
 ---         |    :---:  | :---: |     :---     |
-自动熔炼 | 1 | 斧头<br>镐子<br>铲子 | Blocks that you break get smelted, inlcuing ores, wood, sand and much more |
-王道征途 | 1 | 铲子 | It creates a 3x3 path surface |
-爆炸砍伐 | 1 | 斧头 | It allows you to break wood related blocks in a 3x3 area |
-爆炸挖掘 | 1 | 铲子 | It allows you to break 铲子 related blocks in a 3x3 area |
-连锁耕种 | 1 | 锄头| It creates a 3x3 farmland surface|
-丰饶之神 | 1 | 锄头| While holding this 锄头(in the offhand or mainhand) every 3 minutes you will get vegetation loot.<br>The 可用物品 chance if you are in the overworld or in the nether. You don't get anything if you're in the end |
-急迫 | 2 | 斧头<br>镐子<br>铲子 | While using these 可用物品 you get hast effect. It increases by 1 per level |
-爆炸挖掘 | 1 | 镐子 | It allows you to break 镐子 related blocks in a 3x3 area including ores and stone. If you want to break "harder blocks" such as obsidian or ancient debris,<br> you need to break one of those blocks first in order to be able to break others of the same type around |
-彩虹 | 1 | shears | When you shear a sheep, it will give you a different wool color randomly |
-补种 | 1 | 锄头| When you break any crop (including nether wart), it will replant itself automatically |
-镰刀 | 2 | 锄头| It allows you to break 锄头related blocks in a 3x3 or 5x5 surface, including crops and vegetation. |
-灵魂收割 | 3 | 锄头| You need to have this 锄头in your offhand, it will deal procedural damage to nearby entities.<br>The effective radious increases per 附魔名称 level and your 锄头will loose durability over time. You also display some particles when using this 附魔名称 |
-水柱 | 3 | 钓鱼竿 | You need to have this 钓鱼竿 in your offhand, when right clicking, you will shoot a powerful beam.<br>This beam will ignore the armor and deal a high amount of damage.<br>The beam range increases by 10 blocks per level and the 钓鱼竿 loose<br> a lot of durability each time you use it |
-终结 | 3 | 斧头 | If you deal a critical hit to an entity, it has a 25% chance to generate a group of lightning bolts.<br>The amount of lightning bolts increases per 附魔名称 level |
-连锁伐木 | 1 | 斧头 | It allows you to break logs that are connected each other. This means that you are able to chop down<br>an entire tree with it's leaves or roots. This 附魔名称 also work for stripped logs |
-传送 | 5 | 斧头 | When you hit a mob it has a chance to be randomly teleported around you.<br>the chance increase by 5% per level and it works in all dimansions. |
-连锁采集 | 1 | 镐子 | When you break an ore block, you will break the entire ore vein that it is connected to. This<br>附魔名称 also work with fortune and autosmelt at the same time |
+地狱之触 | 1 | 斧头<br>镐子<br>铲子 | 自动熔炼你挖掘的方块 |
+王道征途 | 1 | 铲子 | 创建一个3x3地草径 |
+爆炸砍伐 | 1 | 斧头 | 在3x3的区域内连锁采集木头 |
+爆炸挖掘 | 1 | 铲子 | 可以挖掘3x3的区域，只有铲子会产生连锁 |
+开荒 | 1 | 锄头| 创建一个3x3的耕地|
+丰饶之神+ | 1 | 锄头| 手持着这个物品3分钟，你会获得一些随机的农作物，取决于你在什么维度 |
+锐利 | 2 | 斧头<br>镐子<br>铲子 | 你可以挖得越快 |
+爆炸挖掘+ | 1 | 镐子 | 使你可以挖掘3x3的区域，只有稿子会产生连锁 |
+彩虹 | 1 | shears | 会使每次剪掉一只羊的羊毛，他都是随机的颜色，在发射器中不会生效! |
+大地恩赐 | 1 | 锄头| 自动补种，你需要拿着这个锄头来收农作物! |
+镰刀 | 2 | 锄头| 范围收割农作物 |
+灵魂收割 | 3 | 锄头| 在范围内对生物造成伤害，你必须拿着这个锄头在你的副手，锄头会随着时间的推移失去耐久 |
+水柱 | 3 | 钓鱼竿 |当装备在副手时右键，他会射出一个有力的水柱，穿透护甲造成伤害注意，每次使用钓竿都会损失耐久，无视耐久附魔! |
+终结 | 3 | 斧头 | 每一次你暴击有25%几率召唤闪电 |
+森林灾星 | 1 | 斧头 | 只需要挖掉一个木头，你就可以挖掉一整棵树 |
+传送 | 5 | 斧头 | 当你击中一个生物，他有概率随机传送到你附近，每一级大概增加概率为5% |
+连锁采集 | 1 | 镐子 | 挖掘掉全部连着的矿物 |
 
 # 护甲
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
 ---         |    :---:  | :---: |     :---     |
-迅捷 | 3 | 靴子 | It increases your movement speed, 0.33% per level |
-防爆体质 | 1 | 头盔<br>马鞍 | Nearby tnts and creepers won't explode while wearing this 附魔名称 |
-击退抗性 | 2 | 盾牌 | You get extra knockback resistance, 2.5 per level |
-剧毒抗体 | 2 | 胸甲<br>马鞍 | You get inmune to vanilla damage effects, like poison, wither or slowness. Turtle master potion and other<br>effects caused by other 附魔名称s, aren't nullified by this 附魔名称 |
-下界合金强化 | 2 | 鞘翅 | The 鞘翅 gets +2 armor poitns per level |
-饱和 | 1 | 胸甲 | Every 3 minutes, you get feeded automatically |
-夜视 | 1 | 头盔 | You get permanent night vision effect |
-野蛮冲撞 | 2 | 靴子 | If you sprint for 5 seconds straight (without leaving the ground), you generate a trail that will damage nearby mobs, but not yourself.<br>The duration of the trails increases +5 seconds per 附魔名称 level |
-岩浆视野 | 1 | 胸甲 | When you accumulate too much damage constantly you will generate a "fire aura" that affects any mob in a 15 block area. When this happens, you will gain fire resistance and the armor and helnd 可用物品 from the affected entities will have chance to lose their durability. |
-韧性提升 | 3 | 盾牌 | Gives 2 armor toughness poits to your 盾牌, increasing +1 per level|
-英雄不朽 | 1 | 护腿 | This 附魔名称 protects you against death (in most of the cases), when this happens it has a 5 minutes cooldown |
-岩浆行者 | 1 | 靴子<br>马鞍 | Allows you to walk above lava sources. It first generate a layer of smooth basalt that<br>is later converted into a layer of basalt to finally return as lava again |
-跳跃提升 | 3 | 护腿 | Get the leaping effect, it increases per 附魔名称 level |
-生命提升 | 5 | 胸甲 | You gain +2 extra hearts per level when you wear this 胸甲 |
-磁力 | 1 | 头盔 | Every item that is in a 7 block radious will get picked up by you |
-反伤刺甲 | 1 | 盾牌 | When you block an attack, you damage the mob that is trying to just you |
-圣光庇护 | 2 | 护腿<br>马鞍 | You regenerate a lot faster if you take too much damage |
-天空行者 | 1 | 靴子 | Allows you to fly if there is a 4 blocks gap below your feet. To desced just crouch. This 附魔名称<br>doesn't work while using an 鞘翅, and you will need an 8 block gap to trigger it if you have leaping enchanted 护腿 |
-海豚的眷顾 | 1 | 护腿 | Gain dolphin's grace effect while swimming |
-时间冻结 | 2 | 头盔 | You paralize your enemies. To trigger it you need to crouch for 4 seconds whitout leaving the floor.<br>The effects duration and effective radious increases per 附魔名称 level  |
-龟壳防御 | 2 | 盾牌 | If you crouch while blocking an attack with this 盾牌, you trigger protective turtle shells.<br>These shells will protect you against any projectile and will push back your enemies for 10 seconds. It also give you resistance and slowness effect |
+敏捷 | 3 | 靴子 | 你跑得越快 |
+防爆体质 | 1 | 头盔<br>马鞍 | 苦力怕和tnt在你身边都不会爆炸 |
+击退抗性 | 2 | 盾牌 | 将会使你变成一个真正的坦克，每一级增加2.5击退抗性 |
+剧毒抗体 | 2 | 胸甲<br>马鞍 | 随着等级提升，增加能免疫的药水效果 |
+装甲之翼 | 2 | 鞘翅 | 当你穿着这枚鞘翅时增加护甲值 |
+饱和 | 1 | 胸甲 | 每分钟自动回复饥饿值 |
+照明灯 | 1 | 头盔 | 让你免受黑暗的苦恼 |
+野蛮冲撞 | 2 | 靴子 | 在你的背后产生一个伤害性极强的轨迹，你需要向前疾跑5秒，才可以触发，这个轨迹有时长限制，当你停下来会消失 |
+熔岩视野 | 1 | 胸甲 | 如果你不断受到伤害，累积太多伤害，会产生火焰光环，并持续伤害周围15个方块内的任何实体，此外，受影响实体的装备和物品有可能会失去一些耐久 |
+韧性提升+ | 3 | 盾牌 | 给予你更多的盔甲韧性 |
+英雄不朽 | 1 | 护腿 | 当你的血量很低，他会自动给你回血，但是不意味你可以摆脱死亡! |
+岩浆行者 | 1 | 靴子<br>马鞍 | 你可以在岩浆上行走 |
+跳跃提升 | 3 | 护腿 | 你就跳得越高 |
+生机勃勃+ | 5 | 胸甲 | 给予你更多生命 |
+磁铁 | 1 | 头盔 | 增加吸引物品的范围 |
+钉刺 | 1 | 盾牌 | 你如果挡住了一个生物的攻击，生物会受到反伤 |
+圣光庇护 | 2 | 护腿<br>马鞍 | 当你受到一定伤害时，获得生命回复效果 |
+天空行者 | 1 | 靴子 | 你可以在天空中行走-你需要以下条件来触发：距离地面4个方块或者空气在你的下方，如果你拥有"跳跃齐声" 附魔，那你需要8个方块，当你穿着鞘翅时，他不会生效! |
+海豚的眷顾+ | 1 | 护腿 | 给予玩家"海豚的恩惠"效果 |
+时间冻结 | 2 | 头盔 | 蹲下四秒来触发，脚下要有方块，给予8格方块半径内的所有实体缓慢效果 |
+龟壳防御 | 2 | 盾牌 | 他会防御箭矢三叉戟，还有其他弹射物对你造成的伤害，乌龟壳会保护你对抗附近的实体 |
