@@ -12,21 +12,21 @@
 攻速提升 | 3 | 剑<br>三叉戟 | 每级都会提升你的攻击速度 |
 连续得分奖励 | 1 | 剑 | 在短时间内你击杀的实体越多，你的伤害和速度越强 |
 爆炸箭矢 | 1 | 弓 | 在你射出的箭矢降落的位置产生爆炸 |
-火之波浪 | 1 | 弩 | When an arrow lands, it creates a ring of fireballs around your target |
-背水一战 | 1 | 剑 | You become stronger when you're at low hp |
-生命汲取 | 1 | 剑 | When you hit an enemy, part of the damage is turned into health to regenerate yourself |
-海神祝福 | 2 | 三叉戟 | This 附魔名称 only triggers if your target is in water or during raining or thundering weather<br>When you hit a mob, you have a chance make it spin and go away from you |
-剧毒附加 | 3 | 剑<br>三叉戟 | When you hit a mib, it will get poisoned. The damage increases by the level of 附魔名称<br>If you throw a 三叉戟, it will also poison the hitted mob |
-地刺 | 1 | 弩 | Arrows that land will generate a group of evoker fangs that give the blindness effect |
-狙击 | 1 | 弩 | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
-审判 | 1 | 三叉戟 | When throwing a 三叉戟, if that 三叉戟 hit a mob, it will send it up to the air |
-经验增益 | 1 | 斧头<br>剑<br>三叉戟 | When you kill a mob, the xp dropped will be of more value|
+火之波浪 | 1 | 弩 | 当箭矢击中生物或着陆，会在命中点生成一圈火焰 |
+狂战士 | 1 | 剑 | 使你血量越低就越强大 |
+生命汲取 | 1 | 剑 | 可以从敌人身上吸血 |
+海神祝福 | 2 | 三叉戟 | 赐予你海神的祝福，命中敌人时有概率召唤水龙卷 |
+剧毒附加 | 3 | 剑<br>三叉戟 | 会使目标获得剧毒效果 |
+地刺 | 1 | 弩 | 当你的箭矢击中生物或着陆，他会召唤一个地刺，被命中的敌人会获得 "失明" 效果 |
+狙击 | 1 | 弩 | 你射出的箭矢飞行越远伤害越高 |
+审判 | 1 | 三叉戟 | 被击中的实体会被送到天上 (在水中无效) |
+经验增益 | 1 | 斧头<br>剑<br>三叉戟 | 当你击杀了生物你将会获得额外经验 |
 
 
 # 工具
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
----         |    :-----:  | :---: |     :---     |
+---         |    :---:  | :---: |     :---     |
 自动熔炼 | 1 | 斧头<br>镐子<br>铲子 | Blocks that you break get smelted, inlcuing ores, wood, sand and much more |
 王道征途 | 1 | 铲子 | It creates a 3x3 path surface |
 爆炸砍伐 | 1 | 斧头 | It allows you to break wood related blocks in a 3x3 area |
@@ -48,7 +48,7 @@
 # 护甲
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
----         |    :-----:  | :---: |     :---     |
+---         |    :---:  | :---: |     :---     |
 迅捷 | 3 | 靴子 | It increases your movement speed, 0.33% per level |
 防爆体质 | 1 | 头盔<br>马鞍 | Nearby tnts and creepers won't explode while wearing this 附魔名称 |
 击退抗性 | 2 | 盾牌 | You get extra knockback resistance, 2.5 per level |
