@@ -33,5 +33,5 @@ TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您�
 
 * External Features
   - [Resource Pack](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/TE+-Resource-pack)
-  - [Addons](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki)
+  - [Addons](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Addons)
   - [Complements](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Complement-list)
