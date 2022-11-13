@@ -15,10 +15,10 @@ TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您�
 ## **索引**
 
 * Items
-  - [Guide Book](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Guide-Book)
-  - [Charged Bookshelf](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Charged-Bookshelf)
-  - [Technical Anvil](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil)
-  - [Birthday Potion](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Birthday-Potion)
+  - [Guide Book](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Guide-Book)
+  - [Charged Bookshelf](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Charged-Bookshelf)
+  - [Technical Anvil](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Technical-Anvil)
+  - [Birthday Potion](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Birthday-Potion)
 
 * Main Mechanincs
   - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
