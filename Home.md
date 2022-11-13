@@ -21,18 +21,18 @@ TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您�
   - [Birthday Potion](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Birthday-Potion)
 
 * Main Mechanincs
-  - [Enchanting system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Enchanting-System)
-  - [Disenchant system](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Disenchant-system)
-  - [Technical Anvil Modes](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Technical-Anvil-Modes)
-  - [Extentions](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Extentions)
-  - [Admin Commands](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Admin-Commands)
+  - [Enchanting system](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Enchanting-System)
+  - [Disenchant system](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Disenchant-system)
+  - [Technical Anvil Modes](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Technical-Anvil-Modes)
+  - [Extentions](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Extentions)
+  - [Admin Commands](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Admin-Commands)
 
 * New Enchantments
-  - [Custom Enchantments](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Enchantments)
-  - [Custom Curses](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Custom-Curses)
-  - [Exceeded vanilla books](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/Exceeded-Vanilla-Enchantments)
+  - [Custom Enchantments](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Custom-Enchantments)
+  - [Custom Curses](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Custom-Curses)
+  - [Exceeded vanilla books](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Exceeded-Vanilla-Enchantments)
 
 * External Features
-  - [Resource Pack](https://github.com/Frektip/Technical-Enchant-Renewed/wiki/TE--Resource-pack)
-  - [Addons](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
-  - [Complements](https://github.com/Frektip/Technical-Enchant-Complements/wiki/Complement-list)
+  - [Resource Pack](https://github.com/Frektip/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/TE--Resource-pack)
+  - [Addons](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki)
+  - [Complements](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Complement-list)
