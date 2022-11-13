@@ -11,25 +11,25 @@ TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您�
 
 ## **索引**
 
-* Items
+* 物品
   - [教程书](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Guide-Book)
   - [充能书架](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Charged-Bookshelf)
   - [TE+铁砧](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Technical-Anvil)
   - [生日药水](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Birthday-Potion)
 
-* Main Mechanincs
+* 主要系统
   - [附魔系统](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Enchanting-System)
   - [袪魔系统](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Disenchant-system)
   - [TE+铁砧](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Technical-Anvil-Modes)
   - [扩展](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Extentions)
   - [命令](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Admin-Commands)
 
-* New Enchantments
+* 新的附魔
   - [TE+附魔](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Custom-Enchantments)
   - [TE+诅咒](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Custom-Curses)
   - [超限附魔](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Exceeded-Vanilla-Enchantments)
 
-* External Features
+* 更多功能
   - [材质包](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/TE+-Resource-pack)
   - [附属开发](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Addons)
   - [支持列表](https://github.com/Jeffrey13125648/Technical-Enchant-Renewed_zh-cn/wiki/Complement-list)
