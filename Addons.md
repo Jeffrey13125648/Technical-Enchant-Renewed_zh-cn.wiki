@@ -1,1 +1,1 @@
-由于目前我还没取得工具作者的同意,所以不会对该wiki进行翻译 [跳转](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
+由于该内容工作量较大,所以目前暂时不会对该wiki进行翻译,随缘更新 英文原版-[跳转](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
