@@ -1,0 +1,1 @@
+由于目前我还没取得工具作者的同意,所以不会对该wiki进行翻译 [跳转](https://github.com/Frektip/Technical-Enchant-Addons/wiki)
