@@ -1,5 +1,5 @@
 # Go Fish complement
-- 支持物品: Fishing rods
+- 支持物品: 钓鱼竿
 
 - 这是对 "[go fish mod](https://www.curseforge.com/minecraft/mc-mods/go-fish)"
 
