@@ -5,7 +5,7 @@
 # 武器
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
----         |    :---:  | :---: |     :---     |
+---         |    :-----:  | :---: |     :---     |
 精准射击 | 1 | 弓<br>弩 | Arrows aren't affected by gravity |
 Anti Explosion | 1 | 弓<br>剑<br>三叉戟 | Nearby tnts and creepers won't explode while holding this item |
 Arachnid | 1 | 弓 | when the arrow lands it will generate a group of cobwebs |
