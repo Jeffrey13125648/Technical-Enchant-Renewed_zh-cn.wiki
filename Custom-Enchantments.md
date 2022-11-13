@@ -26,7 +26,7 @@
 # 工具
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
----         |    :---:  | :---: |     :---     |
+---         |    :-----:  | :---: |     :---     |
 自动熔炼 | 1 | 斧头<br>镐子<br>铲子 | Blocks that you break get smelted, inlcuing ores, wood, sand and much more |
 王道征途 | 1 | 铲子 | It creates a 3x3 path surface |
 爆炸砍伐 | 1 | 斧头 | It allows you to break wood related blocks in a 3x3 area |
@@ -48,7 +48,7 @@
 # 护甲
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
----         |    :---:  | :---: |     :---     |
+---         |    :-----:  | :---: |     :---     |
 迅捷 | 3 | 靴子 | It increases your movement speed, 0.33% per level |
 防爆体质 | 1 | 头盔<br>马鞍 | Nearby tnts and creepers won't explode while wearing this 附魔名称 |
 击退抗性 | 2 | 盾牌 | You get extra knockback resistance, 2.5 per level |
