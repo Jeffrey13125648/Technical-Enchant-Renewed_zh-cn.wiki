@@ -6,21 +6,21 @@
 
 附魔名称 | 最高等级 | 可用物品 | 描述 |
 ---         |    :-----:  | :---: |     :---     |
-精准射击 | 1 | 弓<br>弩 | Arrows aren't affected by gravity |
-Anti Explosion | 1 | 弓<br>剑<br>三叉戟 | Nearby tnts and creepers won't explode while holding this item |
-Arachnid | 1 | 弓 | when the arrow lands it will generate a group of cobwebs |
-Attack Speed | 3 | 剑<br>三叉戟 | It increases your attack speed +0.3 per level |
-Bloody Blade | 1 | 剑 | The more obs you kill continuously, the stronger and faster you get |
-Explosive | 1 | 弓 | The arrows you shoot are going to explode |
-Fireball Wave | 1 | 弩 | When an arrow lands, it creates a ring of fireballs around your target |
-Last Stand | 1 | 剑 | You become stronger when you're at low hp |
-Life Steal | 1 | 剑 | When you hit an enemy, part of the damage is turned into health to regenerate yourself |
-Marine Grace | 2 | 三叉戟 | This 附魔名称 only triggers if your target is in water or during raining or thundering weather<br>When you hit a mob, you have a chance make it spin and go away from you |
-Poison Aspect | 3 | 剑<br>三叉戟 | When you hit a mib, it will get poisoned. The damage increases by the level of 附魔名称<br>If you throw a 三叉戟, it will also poison the hitted mob |
-Shock Fangs | 1 | 弩 | Arrows that land will generate a group of evoker fangs that give the blindness effect |
-Sniper | 1 | 弩 | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
-Waterjet | 1 | 三叉戟 | When throwing a 三叉戟, if that 三叉戟 hit a mob, it will send it up to the air |
-Xp Boost | 1 | 斧头<br>剑<br>三叉戟 | When you kill a mob, the xp dropped will be of more value|
+精准射击 | 1 | 弓<br>弩 | 箭头不受重力影响 |
+防爆 | 1 | 弓<br>剑<br>三叉戟 | 拿着这个东西时，附近的tnt和苦力怕不会爆炸 |
+蛛丝陷阱 | 1 | 弓 | when the arrow lands it will generate a group of cobwebs |
+攻速提升 | 3 | 剑<br>三叉戟 | It increases your attack speed +0.3 per level |
+连续得分奖励 | 1 | 剑 | The more obs you kill continuously, the stronger and faster you get |
+爆炸箭矢 | 1 | 弓 | The arrows you shoot are going to explode |
+火之波浪 | 1 | 弩 | When an arrow lands, it creates a ring of fireballs around your target |
+背水一战 | 1 | 剑 | You become stronger when you're at low hp |
+生命汲取 | 1 | 剑 | When you hit an enemy, part of the damage is turned into health to regenerate yourself |
+海神祝福 | 2 | 三叉戟 | This 附魔名称 only triggers if your target is in water or during raining or thundering weather<br>When you hit a mob, you have a chance make it spin and go away from you |
+剧毒附加 | 3 | 剑<br>三叉戟 | When you hit a mib, it will get poisoned. The damage increases by the level of 附魔名称<br>If you throw a 三叉戟, it will also poison the hitted mob |
+地刺 | 1 | 弩 | Arrows that land will generate a group of evoker fangs that give the blindness effect |
+狙击 | 1 | 弩 | It increases the damage that an arrow deals if it travels long distances. You can<br>even one-shot a player with this. |
+审判 | 1 | 三叉戟 | When throwing a 三叉戟, if that 三叉戟 hit a mob, it will send it up to the air |
+经验增益 | 1 | 斧头<br>剑<br>三叉戟 | When you kill a mob, the xp dropped will be of more value|
 
 
 # 工具
