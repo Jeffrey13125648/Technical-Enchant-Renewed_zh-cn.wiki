@@ -1,4 +1,4 @@
-# **欢迎使用Technical Enchant+wiki!! [English](https://github.com/Frektip/Technical-Enchant-Renewed/wiki)**
+# **欢迎使用Technical Enchant+wiki!! [English](https://github.com/Frektip/Technical-Enchant-Renewed/wiki) | 中文**
 
 这个数据包也被称为TE+，它被“更新”了，因为原始版本是由Hardel制造的。然而，这个数据包完全不同，有大量的原始内容来改善使用这个数据包时的体验。
 
