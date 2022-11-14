@@ -1,4 +1,4 @@
-# **欢迎使用Technical Enchant+wiki!! [English](https://github.com/Frektip/Technical-Enchant-Renewed/wiki) | 中文**
+# **欢迎使用Technical Enchant+wiki!! **
 这个数据包也被称为TE+，它被“更新”了，因为原始版本是由Hardel制造的。然而，这个数据包完全不同，有大量的原始内容来改善使用这个数据包时的体验。
 
 TE+目前可用于Minecraft 1.17.x、1.18.x和1.19.x。但是，下载适合您想要的Minecraft版本的正确版本的数据包非常重要。
